@@ -1,0 +1,47 @@
+
+/*Se aplican directamente al archivo anteriormente creado*/
+*{
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    text-align:justify;
+}
+
+.alert,
+.subtitle{
+    background-color: lightgray;
+}
+
+.alert{
+    color:red;
+}
+
+.subtitle{
+    color: white;
+}
+
+
+#books_title{
+    background-color: beige;
+}
+
+#movies_title{
+    background-color: lightcoral;
+}
+
+li{
+    color: blue;
+}
+
+
+
+/* From here, examples from odin's page */
+
+.ancestor .contents{
+    color: red;
+}
+
+img{
+    height: 108px;
+    width: 192px;
+}
